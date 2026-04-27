@@ -1,0 +1,16 @@
+[project]
+name = "suspension-td3"
+version = "0.1.0"
+description = "Constrained TD3 residual reinforcement learning for quarter-car active suspension energy saving."
+requires-python = ">=3.10"
+dependencies = [
+  "gymnasium>=0.29",
+  "matplotlib>=3.8",
+  "numpy>=1.26",
+  "scipy>=1.11",
+  "torch>=2.1",
+]
+
+[tool.setuptools.packages.find]
+include = ["suspension_td3*"]
+
